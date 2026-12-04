@@ -1,0 +1,43 @@
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 100%;
+  padding: 12px;
+  border: 2px solid #1f1f1f;
+  border-radius: 4px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.button {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  color: #1f1f1f;
+  background-color: #efefef;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  transition: background-color 200ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: #dcdcdc;
+}
